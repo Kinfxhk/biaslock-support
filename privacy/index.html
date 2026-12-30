@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>직캠 에디터 · Fancam Editor (BiasLock) — 개인정보 처리방침 / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf8fc;
+      --card: #ffffff;
+      --ink: #181424;
+      --muted: #5d5672;
+      --line: #e4dff0;
+      --accent: #e04687;
+      --pill: #f3eaf7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e0b16;
+        --card: #171324;
+        --ink: #f6f4fb;
+        --muted: #b2abc6;
+        --line: #2d2642;
+        --accent: #ff73ab;
+        --pill: #231c36;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px 72px;
+      font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "SF Pro Text", "PingFang TC", sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    main { max-width: 780px; margin: 0 auto; }
+    .back { display: inline-block; margin-bottom: 16px; font-weight: 600; color: var(--accent); text-decoration: none; }
+    header {
+      padding: 26px 28px;
+      border-radius: 20px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; line-height: 1.25; }
+    .meta { margin: 0 0 14px; font-size: 14px; color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; font-weight: 600; }
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--pill);
+    }
+    section {
+      padding: 24px 28px;
+      border-radius: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 12px; font-size: 20px; }
+    h3 { margin: 16px 0 6px; font-size: 16px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 24px;
+      padding: 20px 24px;
+      border-radius: 16px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../">&larr; 지원 / Support</a>
+    <header>
+      <h1>개인정보 처리방침 · Privacy Policy · 隱私權政策</h1>
+      <p class="meta">App: 직캠 에디터 - Fancam Editor (BiasLock) · Bundle ID: <code>com.kakin.biaslock</code> · Effective Date: 2026-12-30</p>
+      <nav aria-label="Language">
+        <a href="#ko">한국어</a>
+        <a href="#en">English</a>
+        <a href="#zh-hant">繁體中文</a>
+      </nav>
+    </header>
+
+    <section id="ko" lang="ko">
+      <h2>개인정보 처리방침 (한국어)</h2>
+      <p><strong>직캠 에디터 - Fancam Editor (BiasLock)</strong>는 사용자의 개인정보를 최우선으로 보호하며, 모든 AI 영상 분석과 렌더링을 100% 기기 내부(On-Device)에서만 처리합니다.</p>
+      <ul>
+        <li><strong>수집하지 않는 데이터</strong>: 개발자는 영상, 사진, 오디오, 인물 특징 벡터, 계정 정보, 위치 정보, 기기 식별자, 분석 로그 또는 광고 추적 데이터를 수집·전송·판매하지 않습니다. 외부 서버, 클라우드 업로드, 제3자 분석/광고 SDK를 사용하지 않습니다.</li>
+        <li><strong>온디바이스 AI 처리</strong>: Apple Vision 자세/얼굴 분석, 내장 Core ML Re-ID 외형 임베딩, Metal GPU 컬러/안정화 렌더링, 오디오 DSP는 전 과정이 iPhone 내부에서만 실행됩니다.</li>
+        <li><strong>사진 보관함 및 파일 접근</strong>: 영상 불러오기는 Apple 시스템 사진 선택기(Photos Picker) 및 파일 선택기를 통해 사용자가 직접 선택한 항목만 가져옵니다. 완성된 영상·GIF·스틸컷 저장 시에만 사진 추가 권한(<code>addOnly</code>)을 요청하며, iOS 설정에서 언제든 변경할 수 있습니다.</li>
+        <li><strong>로컬 저장소 및 데이터 삭제</strong>:
+          <ul>
+            <li>저장된 Bias 프로필(재인식용 외형 특징 벡터 및 썸네일)과 앱 설정은 기기 내 앱 전용 저장소(Application Support / UserDefaults)에 보관됩니다.</li>
+            <li>작업 프로젝트 미디어, 편집용 프록시, AI 추적 캐시 및 배치 복구 파일은 iCloud 백업 제외 속성(<code>isExcludedFromBackup</code>)이 적용된 상태로 기기 내부에만 저장됩니다.</li>
+            <li>앱 내 <strong>설정 &rarr; 개인정보 및 로컬 데이터 &rarr; 로컬 프로필 및 임시 캐시 삭제</strong> 버튼으로 언제든 삭제할 수 있으며, 앱 삭제 시 기기 내 모든 앱 데이터가 함께 제거됩니다.</li>
+          </ul>
+        </li>
+        <li><strong>웹페이지 호스팅 안내</strong>: 본 개인정보 처리방침 웹페이지는 GitHub Pages를 통해 제공되며, GitHub는 보안 목적으로 방문자 IP 주소를 기록할 수 있습니다. 본 페이지에는 쿠키, 분석 스크립트, 광고 또는 입력 폼이 없습니다.</li>
+      </ul>
+    </section>
+
+    <section id="en" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p><strong>Fancam Editor (BiasLock)</strong> is designed for complete on-device privacy. All AI tracking, rendering, and audio processing run strictly on your iPhone.</p>
+      <ul>
+        <li><strong>No Data Collected or Uploaded</strong>: The developer does not collect, transmit, share, or sell your videos, photos, audio, appearance feature vectors, account details, analytics, crash telemetry, or advertising identifiers. The app contains zero third-party analytics or ad SDKs and makes no developer server requests.</li>
+        <li><strong>100% On-Device Processing</strong>: Apple Vision pose/face analysis, bundled Core ML Re-ID embeddings, Metal GPU video rendering, and concert audio DSP execute entirely locally on Apple Silicon.</li>
+        <li><strong>Photos Library &amp; Files Access</strong>: Importing clips uses Apple's system Photos Picker and Files importer so the app receives only the specific items you choose. Photos write access (<code>addOnly</code>) is requested only when you choose to save finished videos, GIFs, or stills. You may revoke or adjust permissions anytime in iOS Settings.</li>
+        <li><strong>Local Storage &amp; Deletion</strong>:
+          <ul>
+            <li>Saved Bias Profiles (appearance feature vectors and thumbnails) and app preferences are stored locally in app-private storage (Application Support and UserDefaults).</li>
+            <li>Imported project videos, editing proxies, tracking caches, and batch recovery checkpoints are stored locally with <code>isExcludedFromBackup</code> enabled so large media files are excluded from iCloud Backup.</li>
+            <li>You can delete saved profiles and temporary caches anytime in-app via <strong>Settings &rarr; Privacy &amp; Local Data &rarr; Clear Local Profiles &amp; Temp Cache</strong>, or remove all local data by deleting the app.</li>
+          </ul>
+        </li>
+        <li><strong>Static Page Hosting</strong>: This policy page is hosted on GitHub Pages, which may log visitor IP addresses for security under GitHub's privacy policy. This page uses no cookies, trackers, ads, or forms.</li>
+      </ul>
+    </section>
+
+    <section id="zh-hant" lang="zh-Hant">
+      <h2>隱私權政策（繁體中文）</h2>
+      <p><strong>直拍剪輯 - Fancam Editor（BiasLock）</strong>以 100% 本機離線隱私為核心設計，所有 AI 追蹤、影片渲染及音訊處理皆於你的 iPhone 內完成。</p>
+      <ul>
+        <li><strong>不收集、不上傳任何個人資料</strong>：開發者不會收集、上傳、分享或出售你的影片、相片、音訊、人物特徵向量、帳號資料、使用分析或廣告追蹤識別碼。App 內不含任何第三方統計或廣告 SDK，亦不連接開發者伺服器。</li>
+        <li><strong>全程本機運算</strong>：Apple Vision 骨架／人臉偵測、內建 Core ML Re-ID 特徵提取、Metal GPU 影片渲染及現場音訊 DSP 均完全在裝置本機執行。</li>
+        <li><strong>相簿與檔案權限</strong>：匯入影片採用 Apple 系統相片選擇器及「檔案」選擇器，只存取你主動挑選的素材；儲存完成影片、GIF 或原畫靜照時，才會請求相簿「僅新增（<code>addOnly</code>）」權限。你可隨時於 iOS「設定」更改權限。</li>
+        <li><strong>本機儲存與隨時清除</strong>：
+          <ul>
+            <li>已儲存的 Bias 人物檔案（再識別特徵向量與縮圖）及偏好設定僅保存在 App 專屬本機空間（Application Support／UserDefaults）。</li>
+            <li>專案媒體、剪輯代理片、AI 追蹤快取與批量續傳檔案皆標記 <code>isExcludedFromBackup</code>，不會自動上傳至 iCloud 備份。</li>
+            <li>你可隨時於 App 內 <strong>設定 &rarr; 隱私與本機資料 &rarr; 清除所有本機檔案與快取</strong>一鍵刪除，或刪除 App 以移除所有本機資料。</li>
+          </ul>
+        </li>
+        <li><strong>網頁託管說明</strong>：本私隱政策頁由 GitHub Pages 託管，GitHub 可能基於安全目的記錄訪客 IP 位址。本頁不使用任何 Cookie、分析腳本、廣告或表單。</li>
+      </ul>
+    </section>
+
+    <footer>
+      <strong>개인정보 문의 · Privacy Inquiries · 私隱查詢</strong><br>
+      Email: <a href="mailto:kinfxhk+privacy@gmail.com">kinfxhk+privacy@gmail.com</a><br>
+      개인 영상 파일은 첨부하지 말아 주세요. Please do not attach private media files. 請勿附上私人影片或相片。
+    </footer>
+  </main>
+</body>
+</html>
